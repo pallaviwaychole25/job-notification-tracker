@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Digest · Job Notification Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="top-nav">
+        <div class="top-nav-inner">
+          <a href="/" class="brand" aria-label="Job Notification Tracker home">
+            <div class="brand-mark" aria-hidden="true"></div>
+            <div class="brand-text">
+              <div class="brand-title">Job Notification Tracker</div>
+              <div class="brand-subtitle">Precision-matched roles, calm delivery.</div>
+            </div>
+          </a>
+          <nav class="nav-links" aria-label="Primary navigation">
+            <a href="/dashboard/" class="nav-link">Dashboard</a>
+            <a href="/saved/" class="nav-link">Saved</a>
+            <a href="/digest/" class="nav-link nav-link-active">Digest</a>
+            <a href="/settings/" class="nav-link">Settings</a>
+            <a href="/proof/" class="nav-link">Proof</a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="app-main">
+        <section class="surface" aria-labelledby="digest-heading">
+          <header class="surface-header">
+            <h1 id="digest-heading" class="surface-title">Daily digest</h1>
+            <p class="surface-subtitle">
+              A calm, once-a-day snapshot of roles worth your attention. This page is currently a premium empty state
+              with no dataset, matching, or digest logic.
+            </p>
+          </header>
+
+          <div class="empty-state">
+            <div class="empty-eyebrow">Digest not wired yet</div>
+            <div class="empty-title">Your 9AM ritual is in design mode.</div>
+            <p class="empty-body">
+              When you plug in a dataset and matching rules, this view can summarize the most relevant roles in a
+              single, elegant panel—no infinite scrolling required.
+            </p>
+            <p class="empty-footnote">
+              For now, treat this as a canvas for future digest sections: highlights, saved roles, and proof artifacts.
+              No emails, notifications, or cron-like behavior are implemented.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <span>Job Notification Tracker · Digest</span>
+        <span>Digest scheduling & matching intentionally omitted</span>
+      </footer>
+    </div>
+  </body>
+</html>
+

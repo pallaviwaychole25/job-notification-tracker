@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dashboard · Job Notification Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="top-nav">
+        <div class="top-nav-inner">
+          <a href="/" class="brand" aria-label="Job Notification Tracker home">
+            <div class="brand-mark" aria-hidden="true"></div>
+            <div class="brand-text">
+              <div class="brand-title">Job Notification Tracker</div>
+              <div class="brand-subtitle">Precision-matched roles, calm delivery.</div>
+            </div>
+          </a>
+          <nav class="nav-links" aria-label="Primary navigation">
+            <a href="/dashboard/" class="nav-link nav-link-active">Dashboard</a>
+            <a href="/saved/" class="nav-link">Saved</a>
+            <a href="/digest/" class="nav-link">Digest</a>
+            <a href="/settings/" class="nav-link">Settings</a>
+            <a href="/proof/" class="nav-link">Proof</a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="app-main">
+        <section class="surface" aria-labelledby="dashboard-heading">
+          <header class="surface-header">
+            <h1 id="dashboard-heading" class="surface-title">Dashboard</h1>
+            <p class="surface-subtitle">
+              This is where your upcoming job matches will appear once your dataset is loaded and matching is enabled.
+            </p>
+          </header>
+
+          <div class="empty-state">
+            <div class="empty-eyebrow">Clean empty state</div>
+            <div class="empty-title">No jobs yet.</div>
+            <p class="empty-body">
+              In the next step, you will load a realistic dataset and turn on matching. For now, enjoy the quiet: this
+              dashboard is intentionally calm until your signals are ready.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <span>Job Notification Tracker · Dashboard</span>
+        <span>Dataset & scoring will plug in here later</span>
+      </footer>
+    </div>
+  </body>
+</html>
+

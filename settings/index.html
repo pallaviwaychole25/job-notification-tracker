@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Settings · Job Notification Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="top-nav">
+        <div class="top-nav-inner">
+          <a href="/" class="brand" aria-label="Job Notification Tracker home">
+            <div class="brand-mark" aria-hidden="true"></div>
+            <div class="brand-text">
+              <div class="brand-title">Job Notification Tracker</div>
+              <div class="brand-subtitle">Precision-matched roles, calm delivery.</div>
+            </div>
+          </a>
+          <nav class="nav-links" aria-label="Primary navigation">
+            <a href="/dashboard/" class="nav-link">Dashboard</a>
+            <a href="/saved/" class="nav-link">Saved</a>
+            <a href="/digest/" class="nav-link">Digest</a>
+            <a href="/settings/" class="nav-link nav-link-active">Settings</a>
+            <a href="/proof/" class="nav-link">Proof</a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="app-main">
+        <section class="surface" aria-labelledby="settings-heading">
+          <header class="surface-header">
+            <h1 id="settings-heading" class="surface-title">Notification preferences</h1>
+            <p class="surface-subtitle">
+              Define how Job Notification Tracker should think about "the right role" for you. This is a visual
+              skeleton only—no matching, datasets, or digests are wired up yet.
+            </p>
+          </header>
+
+          <div class="settings-grid">
+            <form class="settings-form" aria-label="Preference placeholders">
+              <div class="field-group">
+                <label for="role-keywords" class="field-label">Role keywords</label>
+                <p class="field-hint">
+                  Add a few role titles or keywords you care about most. For example: &ldquo;Senior Frontend&rdquo;,
+                  &ldquo;Platform Engineer&rdquo;, &ldquo;Staff IC&rdquo;.
+                </p>
+                <input
+                  id="role-keywords"
+                  class="input"
+                  type="text"
+                  name="roleKeywords"
+                  placeholder="e.g. Senior Backend, Staff Engineer, ML Engineer"
+                  autocomplete="off"
+                  disabled
+                />
+              </div>
+
+              <div class="field-group">
+                <label for="preferred-locations" class="field-label">Preferred locations</label>
+                <p class="field-hint">
+                  Countries, time zones, or cities where you are comfortable working from or with.
+                </p>
+                <input
+                  id="preferred-locations"
+                  class="input"
+                  type="text"
+                  name="preferredLocations"
+                  placeholder="e.g. Remote EU, US-East, Berlin, Bangalore"
+                  autocomplete="off"
+                  disabled
+                />
+              </div>
+
+              <div class="field-group">
+                <label for="mode" class="field-label">Mode</label>
+                <p class="field-hint">
+                  Select the working style that best matches what you want right now. Logic is not yet implemented.
+                </p>
+                <select id="mode" name="mode" class="select" disabled>
+                  <option value="">Select mode (placeholder)</option>
+                  <option value="remote">Remote</option>
+                  <option value="hybrid">Hybrid</option>
+                  <option value="onsite">Onsite</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="experience-level" class="field-label">Experience level</label>
+                <p class="field-hint">
+                  Roughly where you sit today. This will later influence seniority bands for suggested roles.
+                </p>
+                <select id="experience-level" name="experienceLevel" class="select" disabled>
+                  <option value="">Select level (placeholder)</option>
+                  <option value="entry">Entry / Junior</option>
+                  <option value="mid">Mid-level</option>
+                  <option value="senior">Senior</option>
+                  <option value="lead">Lead / Staff</option>
+                  <option value="principal">Principal / Director+</option>
+                </select>
+              </div>
+            </form>
+
+            <aside class="settings-note-card" aria-label="Placeholder notice">
+              <div class="settings-note-title">Design-first, logic-later.</div>
+              <p>
+                This page is intentionally a premium visual skeleton. Inputs are disabled on purpose—there is no
+                matching, datasets, filters, or digest logic connected yet.
+              </p>
+              <p>
+                In the next steps, you will:
+              </p>
+              <div class="settings-pill-row">
+                <span class="settings-pill">Load a realistic job dataset</span>
+                <span class="settings-pill">Define matching rules</span>
+                <span class="settings-pill">Wire up the daily digest</span>
+                <span class="settings-pill">Enable saved roles & proof</span>
+              </div>
+              <p>
+                For now, use this screen purely as a reference for layout and information architecture.
+              </p>
+            </aside>
+          </div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <span>Job Notification Tracker · Settings</span>
+        <span>Preferences are visual only · No data stored</span>
+      </footer>
+    </div>
+  </body>
+</html>
+

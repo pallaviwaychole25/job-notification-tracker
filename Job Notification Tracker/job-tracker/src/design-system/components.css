@@ -1,0 +1,120 @@
+/* Buttons */
+.btn {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all var(--transition);
+  font-weight: 500;
+}
+
+.btn-primary {
+  background: var(--color-accent);
+  color: var(--color-surface);
+  border-color: var(--color-accent);
+}
+
+.btn-primary:hover {
+  background: #6D0000;
+  border-color: #6D0000;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.btn-secondary:hover {
+  border-color: var(--color-text);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Inputs */
+.input {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  padding: var(--space-sm);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-text);
+  transition: border-color var(--transition);
+  width: 100%;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-text);
+}
+
+.input-error {
+  border-color: var(--color-accent);
+}
+
+/* Cards */
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-md);
+}
+
+/* Status Badge */
+.badge {
+  display: inline-block;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius);
+  font-size: var(--text-small);
+  font-weight: 500;
+}
+
+.badge-not-started {
+  background: #E8E7E3;
+  color: var(--color-text);
+}
+
+.badge-in-progress {
+  background: #FFF4E6;
+  color: var(--color-warning);
+}
+
+.badge-shipped {
+  background: #E8F5E9;
+  color: var(--color-success);
+}
+
+/* Checkbox */
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.checkbox input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+/* Error Message */
+.error-message {
+  color: var(--color-accent);
+  font-size: var(--text-small);
+  margin-top: var(--space-xs);
+}
+
+/* Success Message */
+.success-message {
+  background: #E8F5E9;
+  border: 1px solid #C8E6C9;
+  color: var(--color-success);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius);
+}
